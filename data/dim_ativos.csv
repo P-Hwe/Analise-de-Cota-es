@@ -1,0 +1,6 @@
+ativo_id,par,codigo,nome,tipo
+1,USD-BRL,USD,Dólar Americano,moeda
+2,EUR-BRL,EUR,Euro,moeda
+3,GBP-BRL,GBP,Libra Esterlina,moeda
+4,BTC-BRL,BTC,Bitcoin,cripto
+5,ETH-BRL,ETH,Ethereum,cripto
